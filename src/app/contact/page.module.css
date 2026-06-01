@@ -1,0 +1,150 @@
+.main {
+  background-color: var(--bg-primary); 
+}
+
+/* Jumbotron */
+.heroWrapper {
+  height: 100vh;
+  position: relative;
+  z-index: 1; 
+  background-color: var(--bg-primary);
+}
+
+.hero {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  transform-origin: center top;
+  position: relative;
+  z-index: 2;
+}
+
+.heroTitle {
+  font-size: clamp(4rem, 10vw, 8.5rem);
+  font-weight: 700;
+  line-height: 0.95;
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+  letter-spacing: -0.04em;
+}
+
+/* Content Layer */
+.contentLayer {
+  position: relative;
+  z-index: 2;
+  background-color: var(--bg-primary); 
+  border-radius: 2rem 2rem 0 0;
+  box-shadow: 0 -20px 50px rgba(0,0,0,0.05);
+}
+
+.contactSection {
+  padding: 8rem 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6rem;
+}
+
+.heading {
+  font-size: 3rem;
+  margin-bottom: 2rem;
+}
+
+.desc {
+  font-size: 1.25rem;
+  color: var(--text-secondary);
+  margin-bottom: 4rem;
+  line-height: 1.6;
+}
+
+.contactMethods {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.method {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.method span {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+}
+
+.method a {
+  font-size: 1.25rem;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.method a:hover {
+  color: var(--text-muted);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.inputGroup label {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+}
+
+.inputGroup input,
+.inputGroup textarea {
+  padding: 1.5rem;
+  border: 1px solid var(--bg-surface-light);
+  border-radius: 0.5rem;
+  background-color: var(--bg-surface);
+  font-size: 1.1rem;
+  color: var(--text-primary);
+  outline: none;
+  transition: border-color 0.3s ease;
+  font-family: inherit;
+}
+
+.inputGroup input:focus,
+.inputGroup textarea:focus {
+  border-color: var(--text-primary);
+}
+
+.submitBtn {
+  padding: 1.5rem;
+  background-color: var(--text-primary);
+  color: var(--bg-primary);
+  font-size: 1.1rem;
+  font-weight: 500;
+  border-radius: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  transition: opacity 0.3s ease;
+}
+
+.submitBtn:hover {
+  opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 4rem;
+  }
+}

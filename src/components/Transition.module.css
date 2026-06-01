@@ -1,0 +1,23 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: #FFFFFF; /* Pure white as requested */
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform-origin: center center;
+  pointer-events: none; /* Let clicks pass if needed, though usually block */
+}
+
+.overlayText {
+  font-family: var(--font-outfit), sans-serif;
+  font-size: clamp(3rem, 10vw, 8rem);
+  text-transform: uppercase;
+  color: var(--text-primary);
+  letter-spacing: -0.04em;
+  font-weight: 700;
+}

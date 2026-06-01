@@ -1,0 +1,165 @@
+.main {
+  background-color: var(--bg-primary); 
+}
+
+/* Jumbotron */
+.heroWrapper {
+  height: 100vh;
+  position: relative;
+  z-index: 1; 
+  background-color: var(--bg-primary);
+}
+
+.hero {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  transform-origin: center top;
+  position: relative;
+  z-index: 2;
+}
+
+.heroTitle {
+  font-size: clamp(4rem, 10vw, 8.5rem);
+  font-weight: 700;
+  line-height: 0.95;
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+  letter-spacing: -0.04em;
+}
+
+.heroSubtitle {
+  font-size: 1.5rem;
+  color: var(--text-secondary);
+}
+
+/* Content Layer */
+.contentLayer {
+  position: relative;
+  z-index: 2;
+  background-color: var(--bg-primary); 
+  border-radius: 2rem 2rem 0 0;
+  box-shadow: 0 -20px 50px rgba(0,0,0,0.05);
+}
+
+/* Story Sections */
+.storySection {
+  padding: 10rem 0;
+  border-bottom: 1px solid var(--bg-surface-light);
+}
+
+.darkSection {
+  background-color: #111111;
+  color: #FFFFFF;
+}
+
+.darkSection .sectionLabel {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.storyBlock {
+  max-width: 900px;
+}
+
+.sectionLabel {
+  font-size: 1.25rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+  margin-bottom: 3rem;
+  font-weight: 500;
+}
+
+.giantText {
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  font-weight: 500;
+  margin-bottom: 4rem;
+}
+
+.normalTextWrapper {
+  margin-left: auto;
+  max-width: 500px;
+}
+
+.normalText {
+  font-size: 1.25rem;
+  line-height: 1.8;
+  color: var(--text-secondary);
+}
+
+.darkSection .normalText {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* Skills Grid */
+.skillsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  margin-top: 4rem;
+  margin-left: auto;
+  max-width: 500px;
+}
+
+.skillCategory h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+}
+
+.skillCategory ul {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.skillCategory li {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  border-bottom: 1px solid var(--bg-surface-light);
+  padding-bottom: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .normalTextWrapper, .skillsGrid {
+    margin-left: 0;
+    max-width: 100%;
+  }
+  .skillsGrid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+/* CTA Section */
+.ctaSection {
+  padding: 12rem 0;
+  background-color: var(--bg-surface);
+  text-align: center;
+}
+
+.ctaContent h2 {
+  font-size: clamp(3rem, 7vw, 6rem);
+  text-transform: uppercase;
+  line-height: 0.9;
+  margin-bottom: 4rem;
+  letter-spacing: -0.04em;
+}
+
+.giantLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.5rem;
+  font-size: clamp(1.25rem, 2.5vw, 2rem);
+  font-weight: 500;
+  border-bottom: 2px solid var(--text-primary);
+  padding-bottom: 0.5rem;
+  transition: gap 0.4s ease;
+}
+
+.giantLink:hover {
+  gap: 2.5rem;
+}
